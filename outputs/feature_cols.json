@@ -1,0 +1,1 @@
+["hour", "dayofweek", "day", "month", "is_weekend", "hour_sin", "hour_cos", "month_sin", "month_cos", "temp_c_synth", "humidity_pct_synth", "lag_1h", "lag_2h", "lag_3h", "lag_24h", "lag_168h", "roll_24h_mean", "roll_24h_std", "Global_intensity_lag24h", "Voltage_lag24h", "Global_reactive_power_lag24h", "Sub_metering_1_lag24h", "Sub_metering_2_lag24h", "Sub_metering_3_lag24h"]
